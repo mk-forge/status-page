@@ -41,7 +41,7 @@ async function checkMonitor(monitor: Monitor): Promise<{
       uptime: operational ? 99.9 : 0,
     }
   } catch (error) {
-    console.error(`Failed to check ${monitor.name}:`, error)
+    console.error('Failed to check %s:', monitor.name, error);
     return {
       operational: false,
       lastCheck: new Date().toISOString(),

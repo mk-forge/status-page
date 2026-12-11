@@ -156,7 +156,7 @@ async function checkMonitor(monitor) {
       responseTime,
     }
   } catch (error) {
-    console.error(`Failed to check ${monitor.name}:`, error.message)
+    console.error('Failed to check %s:', monitor.name, error.message);
     return {
       operational: false,
       status: 'down',
