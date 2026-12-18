@@ -1,13 +1,13 @@
 # Status Page
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-6B1EB9?logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38BDF8?logo=tailwindcss&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CD?logo=make&logoColor=white)
-![ntfy](https://img.shields.io/badge/ntfy-50B7A1?logo=ntfy&logoColor=white)
-![PurgeCSS](https://img.shields.io/badge/PurgeCSS-14161A?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDBDNS4zNzMgMCAwIDUuMzczIDAgMTJhMTIgMTIgMCAwIDAgOS43NjQgMTEuNzkxYy4wNDgtMS4wMDMuMDUyLTIuNTUuMDQ3LTkuOTY3IDAtNS40ODQuMDAzLTkuOTk1LjAxMy0xMC4wMjMuMDI4LS4wOCAyLjI2LS4wNDIgMi42NzguMDQ3YTQuOSA0LjkgMCAwIDEgMy4wNzggMi4wOCA0LjgzNCA0LjgzNCAwIDAgMS0uNyA2LjE2NGMtLjkyNC44NzgtMi4wNDEgMS4zMzQtMy4yOSAxLjMzNC0uMjI1IDAtLjI5LjAxMi0uMzA1LjA2OC0uMDEuMDQzLS4wMiAyLjQxOC0uMDE0IDUuMjg3djUuMTk2QTEyIDEyIDAgMCAwIDEyIDI0YzYuNjI3IDAgMTItNS4zNzMgMTItMTJTMTguNjI3IDAgMTIgMG0tLjY5MSA0LjMxcS0uMDE4LjAwNC0uMDIuMDYzYy0uMDE4LjI0NS0uMDIzIDguMzU4LS4wMDQgOC4zOS4wMS4wMi4wNzUtLjAxNC4xNDUtLjA3IDIuNjczLTEuOTUyIDMuNDY3LTIuNzkyIDMuNzM4LTMuOTM5LjE0LS43NDYtLjE3NC0xLjQ2Ni0xLjAxLTIuMy0uNjk5LS43Mi0xLjY5Mi0xLjM1OC0yLjc3OS0yLjA5OS0uMDM4LS4wMzMtLjA1OC0uMDQ3LS4wNy0uMDQ0eiIvPjwvc3ZnPg==)
+![TypeScript](https://shieldcn.dev/badge/TypeScript.svg?color=007ACC&logo=typescript&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![React](https://shieldcn.dev/badge/React.svg?color=61DAFB&logo=react&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Vite](https://shieldcn.dev/badge/Vite.svg?color=6B1EB9&logo=vite&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![TailwindCSS](https://shieldcn.dev/badge/TailwindCSS.svg?color=38BDF8&logo=tailwindcss&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Cloudflare](https://shieldcn.dev/badge/Cloudflare.svg?color=F38020&logo=cloudflare&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![Make](https://shieldcn.dev/badge/Make.svg?color=6D00CD&logo=make&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![ntfy](https://shieldcn.dev/badge/ntfy.svg?color=50B7A1&logo=ntfy&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
+![PurgeCSS](https://shieldcn.dev/badge/PurgeCSS.svg?color=14161A&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDBDNS4zNzMgMCAwIDUuMzczIDAgMTJhMTIgMTIgMCAwIDAgOS43NjQgMTEuNzkxYy4wNDgtMS4wMDMuMDUyLTIuNTUuMDQ3LTkuOTY3IDAtNS40ODQuMDAzLTkuOTk1LjAxMy0xMC4wMjMuMDI4LS4wOCAyLjI2LS4wNDIgMi42NzguMDQ3YTQuOSA0LjkgMCAwIDEgMy4wNzggMi4wOCA0LjgzNCA0LjgzNCAwIDAgMS0uNyA2LjE2NGMtLjkyNC44NzgtMi4wNDEgMS4zMzQtMy4yOSAxLjMzNC0uMjI1IDAtLjI5LjAxMi0uMzA1LjA2OC0uMDEuMDQzLS4wMiAyLjQxOC0uMDE0IDUuMjg3djUuMTk2QTEyIDEyIDAgMCAwIDEyIDI0YzYuNjI3IDAgMTItNS4zNzMgMTItMTJTMTguNjI3IDAgMTIgMG0tLjY5MSA0LjMxcS0uMDE4LjAwNC0uMDIuMDYzYy0uMDE4LjI0NS0uMDIzIDguMzU4LS4wMDQgOC4zOS4wMS4wMi4wNzUtLjAxNC4xNDUtLjA3IDIuNjczLTEuOTUyIDMuNDY3LTIuNzkyIDMuNzM4LTMuOTM5LjE0LS43NDYtLjE3NC0xLjQ2Ni0xLjAxLTIuMy0uNjk5LS43Mi0xLjY5Mi0xLjM1OC0yLjc3OS0yLjA5OS0uMDM4LS4wMzMtLjA1OC0uMDQ3LS4wNy0uMDQ0eiIvPjwvc3ZnPg==&valueColor=white&logoColor=white&size=xs&height=20&fontSize=11&iconSize=12&radius=3&padX=6)
 
 Status page for my projects built on Cloudflare.
 
